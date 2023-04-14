@@ -4,7 +4,7 @@ Salt is adding random data to your password before it's hashed & stored. Its mai
 
 ### How do I implement SALT?
 
-What is RC4?
+### What is RC4?
 
 ### How do I mount a s3fs bucket using AWS S3?
 
