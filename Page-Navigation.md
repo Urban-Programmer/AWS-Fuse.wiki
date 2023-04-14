@@ -27,7 +27,8 @@ You'll also need to change the permission on the file so it's accessible, too ch
 
 After completing this step you'll save the file, and create a new empty directory that will serve as your mount point. In this directory  you'll run this command.
 
-s3fs os-proj ~/OperatingSystems/Project/AWS-Mount -o passwd_file=~/OperatingSystems/Project/s3fs-credentials -o umask=022
+parallels@debian-gnu-linux-11:~/OperatingSystems/Project$ s3fs os-proj ~/OperatingSystems/Project/AWS-Mount -o passwd_file=~/OperatingSystems/Project/s3fs-credentials -o umask=022
+
 
 This command mounts the s3fx to your local system. 
 
