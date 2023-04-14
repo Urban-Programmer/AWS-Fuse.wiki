@@ -12,5 +12,6 @@ How do I mount a s3fs bucket using AWS S3:
 This video shows how to do it w/o the GitHub repo
 
 What is a FUSE filesystem?
+
 It's a superspace file system framework, which uses the kernel module (fuse.ko), and library (lib fuse), and mount (fuse mount).
 Its purpose is to allow secure, non-privileged mounts. 
