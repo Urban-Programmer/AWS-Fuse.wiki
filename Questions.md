@@ -10,3 +10,5 @@ How do I mount a s3fs bucket using AWS S3:
 
 -> https://www.youtube.com/watch?v=OAJjcVLp5Fs
 This video shows how to do it w/o the GitHub repo
+
+What is a FUSE filesystem?
