@@ -28,6 +28,8 @@ After completing this step you'll save the file, and create a new empty director
 
 > s3fs os-proj ~ [Path-Directory].=/AWS-Mount -o passwd_file= [Path-Directory-Keys]/s3fs-credentials -o umask=022
 
+This command mounts the s3fx to your local system. 
+
 ## Installing s3fs-fuse
 There are instructions on the forked repo page ( https://github.com/Urban-Programmer/s3fs-fuse ).
 However, here are the steps I used to clone, download dependencies, and compile the program.
@@ -38,6 +40,6 @@ However, here are the steps I used to clone, download dependencies, and compile 
 
 
 
-This command mounts the s3fx to your local system. 
+
 
 
